@@ -59,6 +59,4 @@ The system automatically categorizes every query into:
 - **Intents**: Product Inquiry, Technical Support, Billing/Payment, General Info, Complaint, Praise.
 - **Sentiments**: Positive, Neutral, Negative.
 
-## 📝 License
 
-MIT
